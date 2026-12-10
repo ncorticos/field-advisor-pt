@@ -1,0 +1,4 @@
+{
+ "help": "model name -> {\"mic\": dB offset, \"cam\": lux factor}, measured against a reference",
+ "models": {}
+}
